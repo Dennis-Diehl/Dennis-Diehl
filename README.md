@@ -1,7 +1,7 @@
 # Hey there! 👋 I'm Dennis
 
-**Computer Science Student, focused on AI and LLMs.** <br> 
-**AI Platform Engineering Intern at Mercedes-Benz Tech Innovation**
+**M.Sc. Artificial Intelligence and Data Science Student at University of Stuttgart** <br> 
+**AI Platform Engineering Working Student at Mercedes-Benz Tech Innovation**
 
 ![Commit History](assets/game.gif)
 
